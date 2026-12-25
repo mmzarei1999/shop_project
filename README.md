@@ -18,10 +18,10 @@
 6. Validate user input
 
 # Project Files
-main.py - Main program
-shop_utils.py - Calculation functions
-validation.py - Input validation
-.gitignore - Ignore unnecessary files
+. main.py - Main program
+. shop_utils.py - Calculation functions
+. validation.py - Input validation
+. .gitignore - Ignore unnecessary files
 
 How to Run
 Run the following command:
